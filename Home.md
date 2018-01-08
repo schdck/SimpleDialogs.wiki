@@ -7,7 +7,7 @@
 
 Welcome to the SimpleDialogs wiki!
 * :computer: [Downloading and installing](https://github.com/schdck/SimpleDialogs/wiki/Downloading-and-installing)
-* :dart: [Quick start](https://github.com/schdck/SimpleDialogs)
+* :dart: [Quick start](https://github.com/schdck/SimpleDialogs/wiki/Quick-start)
 
 * :books: **Documentation**
   * [Dialog Manager](https://github.com/schdck/SimpleDialogs)
