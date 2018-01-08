@@ -10,7 +10,4 @@ Welcome to the SimpleDialogs wiki!
 * :dart: [Quick start](https://github.com/schdck/SimpleDialogs/wiki/Quick-start)
 
 * :books: **Documentation**
-  * [Dialog Manager](https://github.com/schdck/SimpleDialogs)
-  * [Base dialog](https://github.com/schdck/SimpleDialogs)
-  * [Alert dialog](https://github.com/schdck/SimpleDialogs)
-  * [Progress dialog](https://github.com/schdck/SimpleDialogs)
+  * [Dialogs](https://github.com/schdck/SimpleDialogs/wiki/Dialogs)
