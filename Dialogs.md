@@ -4,7 +4,7 @@ Class that will serve as base (duh) to all the other dialogs.
 
 | Property | Type | Description | Default value |
 | --- | --- | --- | --- |
-| `ExitDialogCommand` | `ICommand` | Gets or sets the command that will be called when any of the dialog buttons are clicked. The command receives `DialogResult` as parameter. |`Not specified`
+| `ExitDialogCommand` | `ICommand` | Gets or sets the command that will be called when any of the dialog buttons are clicked. The command receives `DialogResult` as parameter. |Command that calls `HideVisibleDialog()`
 | `OkButtonContent` | `object` | Gets or sets the `Content` of the Ok/Close button. | `"OK"`
 | `ShowOverlay` | `bool` | Gets or sets a value indicating whether an gray overlay should be displayed behind the dialog | `true`
 | `TitleForeground` | `Brush` | Gets or sets the `Foreground` of the `Title`. | `Brushes.Black`
