@@ -1,6 +1,6 @@
 <div align="center">
 <a href="https://github.com/schdck/SimpleDialogs">
-    <img src="https://github.com/schdck/SimpleDialogs/blob/master/logo.png?raw=true">
+    <img src="https://github.com/schdck/SimpleDialogs/blob/master/Docs/logo.png?raw=true">
 </a>
 <h1>SimpleDialogs Wiki</h1>
 </div>
