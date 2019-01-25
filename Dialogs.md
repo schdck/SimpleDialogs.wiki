@@ -1,3 +1,5 @@
+#### :warning: This documentation page is outdated! It refers to version 1.0.3 and will soon be updated to match v2.0.0-rc
+
 ### public class BaseDialog : Control
 
 Class that will serve as base (duh) to all the other dialogs.
