@@ -6,10 +6,13 @@ You can install SimpleDialogs through [NuGet](https://www.nuget.org/packages/Sim
   
 ... or through NuGet Package Manager directly on your project/solution.
 
-Then just add the following `Resource Dictionary` 
+Then just add one of the following `Resource Dictionary`
   
 ```XML
-<ResourceDictionary Source="pack://application:,,,/SimpleDialogs;component/Controls/Design/SimpleDialogs.xaml" />
+<!-- LIGHT THEME: -->
+<ResourceDictionary Source="pack://application:,,,/SimpleDialogs;component/Themes/Light.xaml" />
+<!-- DARK THEME: -->
+<ResourceDictionary Source="pack://application:,,,/SimpleDialogs;component/Themes/Dark.xaml" />
 ```
   
 ... to your application resources and you are good to go!
@@ -19,19 +22,18 @@ Then just add the following `Resource Dictionary`
 ```XML
 <Application x:Class="SimpleDialogs.Demo.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:d1p1="http://schemas.openxmlformats.org/markup-compatibility/2006"
              StartupUri="MainWindow.xaml"
-             d1p1:Ignorable="d">
-
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             d1p1:Ignorable="d"
+             xmlns:d1p1="http://schemas.openxmlformats.org/markup-compatibility/2006">
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <ResourceDictionary Source="pack://application:,,,/SimpleDialogs;component/Controls/Design/SimpleDialogs.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/SimpleDialogs;component/Themes/Light.xaml" />
             </ResourceDictionary.MergedDictionaries>
-            
-            [Other resources]
+
+            [OTHER RESOURCES]
         </ResourceDictionary>
     </Application.Resources>
 </Application>
