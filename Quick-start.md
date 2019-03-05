@@ -35,6 +35,4 @@ After creating a container, you can show a dialog using `DialogManager.ShowDialo
 
 ### Hiding a dialog
 
-To hide all visible dialog you can use `DialogManager.CloseAllDialogs()`.
-
 To hide a specific dialog, use `DialogManager.CloseDialog(BaseDialog dialog)`
