@@ -21,18 +21,6 @@ Add it to your `Window` (or other control) as you would for any other element. M
 
 After creating a container, you can show a dialog using `DialogManager.ShowDialog(object sender, BaseDialog dialog)`.
 
-###### Here's an example:
-
-    DialogManager.ShowDialog(this, new MessageDialog()
-    {
-        MessageSeverity = MessageSeverity.Warning,
-        Message = "This is a Alert (Warning) Dialog example",
-        Title = "My custom warning"
-    });
-
-###### Result:
-<img width="700" height="300" src="https://github.com/schdck/SimpleDialogs/blob/master/Docs/Screenshots/ExampleDialog.png?raw=true" />
-
 ### Hiding a dialog
 
 To hide a specific dialog, use `DialogManager.CloseDialog(BaseDialog dialog)`
