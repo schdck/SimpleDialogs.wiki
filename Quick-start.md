@@ -19,7 +19,7 @@ Add it to your `Window` (or other control) as you would for any other element. M
 
 ### Showing a dialog
 
-After creating a container, you can show a dialog using `DialogManager.ShowDialog(object sender, BaseDialog dialog)`.
+After creating a container, you can show a dialog using `DialogManager.ShowDialogAsync(object sender, BaseDialog dialog)`.
 
 ### Hiding a dialog
 
